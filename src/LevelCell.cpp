@@ -65,13 +65,12 @@ class $modify(LevelCell) {
                     newObj->removeFromParentAndCleanup(true);
                 }
             }
-        }
-for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+        
     
         for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
             
         CCARRAY_FOREACH(originalIcon->getChildren(), iconObj) {
-            if (CCSprite* newObj = dynamic_cast<CCSprite*>(iconObj)) {
+
                 newObj->setTag(69420);
                 layer->addChild(newObj);
                 newObj->setPosition(newPos);
