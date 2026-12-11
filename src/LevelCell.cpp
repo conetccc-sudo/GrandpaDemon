@@ -56,8 +56,9 @@ class $modify(LevelCell) {
         newIcon->setPosition(originalIcon->getPosition());
         newIcon->setZOrder(originalIcon->getZOrder()+25);
         
-        CCObject* clearObj;
+        
         for (auto clearObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+            
             
             if (CCSprite* newObj = dynamic_cast<CCSprite*>(clearObj)) {
                 if (newObj->getTag() == 69420) {
@@ -65,7 +66,8 @@ class $modify(LevelCell) {
                 }
             }
         }
-
+for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+    
         for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
             
         CCARRAY_FOREACH(originalIcon->getChildren(), iconObj) {
