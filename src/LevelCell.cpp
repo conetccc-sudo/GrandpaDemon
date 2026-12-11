@@ -69,7 +69,9 @@ class $modify(LevelCell) {
     
         
             
-        for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+    for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+     if (CCSprite* newObj = dynamic_cast<CCSprite*>(iconObj)) {
+         
 for (auto clearObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
     
 
