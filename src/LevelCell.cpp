@@ -67,9 +67,11 @@ class $modify(LevelCell) {
             }
         
     
-        for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+        
             
-        CCARRAY_FOREACH(originalIcon->getChildren(), iconObj) {
+        for (auto iconObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+for (auto clearObj : CCArrayExt<CCObject*>(originalIcon->getChildren())) {
+    
 
                 newObj->setTag(69420);
                 layer->addChild(newObj);
